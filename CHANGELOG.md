@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.0](https://github.com/MattJColes/herdr-web-browser/compare/v1.7.0...v1.8.0) (2026-12-07)
+
+
+### Features
+
+* control = "pipe" runs Chrome without a debugging port ([#69](https://github.com/MattJColes/herdr-web-browser/issues/69)) ([04638d7](https://github.com/MattJColes/herdr-web-browser/commit/04638d7a140329dac6c9176cc9a5b9ce7f86c85a))
+
 ## [1.7.0](https://github.com/MattJColes/herdr-web-browser/compare/v1.6.2...v1.7.0) (2026-12-07)
 
 
